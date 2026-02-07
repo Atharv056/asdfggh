@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <!-- Four arrows pointing inward -->
+  <g fill="url(#logoGrad)" stroke="none">
+    <!-- Top left arrow -->
+    <path d="M45 45 L70 45 L70 55 L55 55 L55 70 L45 70 Z"/>
+    <path d="M50 50 L85 85 L78 92 L43 57 Z"/>
+    
+    <!-- Top right arrow -->
+    <path d="M155 45 L155 70 L145 70 L145 55 L130 55 L130 45 Z"/>
+    <path d="M150 50 L115 85 L122 92 L157 57 Z"/>
+    
+    <!-- Bottom left arrow -->
+    <path d="M45 155 L70 155 L70 145 L55 145 L55 130 L45 130 Z"/>
+    <path d="M50 150 L85 115 L78 108 L43 143 Z"/>
+    
+    <!-- Bottom right arrow -->
+    <path d="M155 155 L130 155 L130 145 L145 145 L145 130 L155 130 Z"/>
+    <path d="M150 150 L115 115 L122 108 L157 143 Z"/>
+  </g>
+</svg>
