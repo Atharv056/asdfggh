@@ -2,8 +2,6 @@
 
 A modern, full-stack web application for managing complaints with real-time tracking, file attachments, and admin dashboard.
 
-![Landing Page](/Users/atharvadahake/.gemini/antigravity/brain/ba0a9a43-16a4-4e74-901a-cd5e3252c307/fuze_landing_page_rebrand_1770485853385.png)
-
 ## ✨ Features
 
 ### For Users
